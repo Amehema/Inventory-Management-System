@@ -1,0 +1,13 @@
+mysql> use demo;
+Database changed
+mysql> desc ism;
++----------+-------------+------+-----+---------+----------------+
+| Field    | Type        | Null | Key | Default | Extra          |
++----------+-------------+------+-----+---------+----------------+
+| pid      | int         | NO   | PRI | NULL    | auto_increment |
+| pname    | varchar(60) | NO   |     | NULL    |                |
+| category | varchar(50) | YES  |     | NULL    |                |
+| price    | int         | NO   |     | NULL    |                |
+| quantity | int         | NO   |     | NULL    |                |
++----------+-------------+------+-----+---------+----------------+
+5 rows in set (0.32 sec)
